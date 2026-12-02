@@ -288,7 +288,7 @@ export default function Page() {
             <ol className="flex flex-wrap justify-center gap-2">
               {runningOrder.map((step, i) => (
                 <li key={step} className="rounded-pill border border-line bg-surface px-4 py-2 text-small">
-                  <span className="text-sage font-semibold mr-2">{i + 1}</span>
+                  <span className="text-label font-semibold mr-2">{i + 1}</span>
                   {step}
                 </li>
               ))}
