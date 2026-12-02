@@ -13,8 +13,11 @@ export function Hero() {
         }}
       />
 
-      {/* dark-alt laid over the photo at about 70% so surface text reads clearly */}
-      <div className="absolute inset-0 z-10 bg-dark-alt/70" />
+      {/* dark-alt laid over the photo (--photo-overlay-opacity) so surface text reads clearly */}
+      <div
+        className="absolute inset-0 z-10"
+        style={{ backgroundColor: 'rgb(var(--dark-alt-rgb) / var(--photo-overlay-opacity))' }}
+      />
 
       {/* Content */}
       <div className="relative z-20 text-center px-6 max-w-4xl mx-auto flex flex-col items-center gap-6 pt-28 pb-16">

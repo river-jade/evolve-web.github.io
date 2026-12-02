@@ -1,6 +1,6 @@
 import type { Config } from "tailwindcss";
 import plugin from "tailwindcss/plugin";
-import { colors as brandColors, hexToRgbChannels } from "./lib/brand";
+import { colors as brandColors, hexToRgbChannels, photoOverlayOpacity } from "./lib/brand";
 
 // Every colour token becomes CSS variables on :root, and the Tailwind
 // colour reads the variable, so changing lib/brand.ts recolours the site.
@@ -10,12 +10,15 @@ const brand = Object.fromEntries(
 
 const brandVariables = plugin(({ addBase }) => {
     addBase({
-        ":root": Object.fromEntries(
-            Object.entries(brandColors).flatMap(([name, hex]) => [
-                [`--${name}`, hex],
-                [`--${name}-rgb`, hexToRgbChannels(hex)],
-            ])
-        ),
+        ":root": {
+            ...Object.fromEntries(
+                Object.entries(brandColors).flatMap(([name, hex]) => [
+                    [`--${name}`, hex],
+                    [`--${name}-rgb`, hexToRgbChannels(hex)],
+                ])
+            ),
+            "--photo-overlay-opacity": String(photoOverlayOpacity),
+        },
     });
 });
 

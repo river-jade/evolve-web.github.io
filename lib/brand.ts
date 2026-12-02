@@ -35,6 +35,11 @@ export const colors = {
   white: '#FFFFFF', // form fields
 } as const
 
+// How strongly dark-alt is laid over photos behind surface text (hero).
+// Raise it if a palette's dark-alt is lighter, so the worst case (surface
+// text over a white sky) stays at 4.5:1.
+export const photoOverlayOpacity = 0.7
+
 export type ColorName = keyof typeof colors
 
 /** "#F5EBD7" -> "245 235 215", for rgb(var(--x-rgb) / <alpha>) */
