@@ -136,7 +136,7 @@ export default function Page() {
           className="spiral-pattern -right-40 -top-24 w-[560px] max-w-none"
         />
         <div className="relative max-w-3xl mx-auto flex flex-col items-center text-center gap-6">
-          <p className="label !text-leaf">For everyone who has been part of Evolve</p>
+          <p className="label !text-label-on-dark">For everyone who has been part of Evolve</p>
           <h1 className="font-display text-heading-1 md:text-display title">
             Evolve 2027: help shape what we do next
           </h1>
@@ -499,7 +499,7 @@ export default function Page() {
               ],
             ].map(([dt, dd]) => (
               <div key={String(dt)}className="grid sm:grid-cols-[9rem_1fr] gap-1 sm:gap-4 border-b border-surface/15 pb-3 last:border-0">
-                <dt className="label !text-leaf sm:pt-1">{dt}</dt>
+                <dt className="label !text-label-on-dark sm:pt-1">{dt}</dt>
                 <dd>{dd}</dd>
               </div>
             ))}

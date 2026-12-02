@@ -198,7 +198,7 @@ export const ScheduleGrid = ({ events, workshops, year }: Props) => {
           }}
         >
           {/* Header Row */}
-          <div className="sticky top-0 z-20 bg-dark-alt p-4 text-right font-semibold text-leaf text-label uppercase tracking-[0.3em]"
+          <div className="sticky top-0 z-20 bg-dark-alt p-4 text-right font-semibold text-label-on-dark text-label uppercase tracking-[0.3em]"
             style={{ gridRow: 1, gridColumn: 1 }}
           >
             Time

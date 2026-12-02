@@ -12,7 +12,7 @@ export function GET(request: Request) {
         tw="flex flex-col w-full h-full justify-center px-24"
         style={{ backgroundColor: colors['dark-alt'], color: colors.surface }}
       >
-        <div tw="flex text-2xl" style={{ letterSpacing: '0.3em', color: colors.leaf }}>
+        <div tw="flex text-2xl" style={{ letterSpacing: '0.3em', color: colors['label-on-dark'] }}>
           EVOLVE COMMUNITY
         </div>
         <h2 tw="flex flex-col text-7xl text-left mt-6" style={{ fontWeight: 400, lineHeight: 1.1 }}>

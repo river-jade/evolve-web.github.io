@@ -22,7 +22,7 @@ export default function Footer() {
         <div className="grid gap-10 md:grid-cols-2 md:items-start">
           <div className="flex flex-col gap-4">
             <LogoLockup variant="dark" className="h-[72px] w-auto self-start" />
-            <p className="label !text-leaf">Connect · Grow · Evolve</p>
+            <p className="label !text-label-on-dark">Connect · Grow · Evolve</p>
 
             {/* Contact Info */}
             <p className="text-small font-medium mt-4">

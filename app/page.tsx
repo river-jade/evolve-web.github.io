@@ -84,7 +84,7 @@ export default function Page() {
       {/* <section id="events" className="py-20 px-6 bg-dark-alt text-surface">
         <div className="max-w-5xl mx-auto">
           <div className="flex flex-col items-center text-center mb-12">
-            <span className="label !text-leaf mb-2">Join the next gathering</span>
+            <span className="label !text-label-on-dark mb-2">Join the next gathering</span>
             <h2 className="font-display text-heading-1 md:text-display">Evolve Festival 2026</h2>
           </div>
 

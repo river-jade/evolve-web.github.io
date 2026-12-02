@@ -25,6 +25,7 @@ export const colors = {
   'accent-hot': '#E76F51', // Coral: highlight on light, spiral arm on light
   'dark-alt': forest, // primary buttons, dark bands, photo overlays
   'dark-alt-hover': '#2B4A42', // hover state for dark-alt buttons
+  'label-on-dark': '#A7C7A0', // small labels on dark-alt; leaf unless a palette needs more contrast
 
   // Text and lines on light grounds
   'ink-soft': '#2B4A42', // secondary body text
