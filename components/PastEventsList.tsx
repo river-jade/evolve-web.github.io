@@ -53,7 +53,7 @@ export function PastEventsCompact() {
   return (
     <ul className="space-y-3">
       {pastEvents.map((e, i) => (
-        <Link href={`/${e.slug}`} key={i} className="block hover:bg-sand rounded-sm p-2 transition-colors">
+        <Link href={`/${e.slug}`} key={i} className="block hover:bg-ground rounded-sm p-2 transition-colors">
           <li className="flex justify-between gap-4 text-small border-b border-line pb-2 last:border-0">
             <span className="font-medium text-forest">{e.title}</span>
             <span className="text-ink-soft whitespace-nowrap">{e.date}</span>

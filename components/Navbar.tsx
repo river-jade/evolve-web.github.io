@@ -4,6 +4,7 @@ import Link from 'next/link'
 import { useEffect, useState, useCallback } from 'react'
 import { usePathname } from 'next/navigation'
 import { cx } from 'lib/cx'
+import { LogoLockup } from './Logo'
 
 const NAV_LINKS = [
   { href: '/', label: 'Home', mobileOnly: true },
@@ -50,8 +51,8 @@ export function Navbar({ overlay = false }: { overlay?: boolean }) {
         className={cx(
           'fixed top-0 left-0 right-0 z-50 transition-all duration-300 border-b',
           isTransparent
-            ? 'bg-transparent border-transparent text-paper py-4'
-            : 'bg-sand/95 backdrop-blur-md border-line text-forest py-2'
+            ? 'bg-transparent border-transparent text-surface py-4'
+            : 'bg-ground/95 backdrop-blur-md border-line text-forest py-2'
         )}
       >
         <div className="max-w-7xl mx-auto px-6 md:px-16 flex items-center justify-between">
@@ -59,13 +60,7 @@ export function Navbar({ overlay = false }: { overlay?: boolean }) {
           {/* BRANDING */}
           {/* Horizontal lockup. Kept at 60px so the double spiral stays above its 48px minimum. */}
           <Link href="/" className="flex items-center" onClick={closeMobileMenu} aria-label="Evolve home">
-            <img
-              src={isTransparent ? '/brand/evolve-lockup-horizontal-on-dark.svg' : '/brand/evolve-lockup-horizontal.svg'}
-              alt="Evolve"
-              width={220}
-              height={60}
-              className="h-[60px] w-auto"
-            />
+            <LogoLockup variant={isTransparent ? 'dark' : 'light'} className="h-[60px] w-auto" />
           </Link>
 
           {/* DESKTOP NAV */}
@@ -78,8 +73,8 @@ export function Navbar({ overlay = false }: { overlay?: boolean }) {
               className={cx(
                 "px-5 py-2 rounded-pill font-semibold transition-colors",
                 isTransparent
-                  ? "bg-sun text-forest hover:bg-paper"
-                  : "bg-forest text-paper hover:bg-ink-soft"
+                  ? "bg-accent-warm text-forest hover:bg-surface"
+                  : "bg-dark-alt text-surface hover:bg-dark-alt-hover"
               )}
             >
               Get Tickets
@@ -95,17 +90,17 @@ export function Navbar({ overlay = false }: { overlay?: boolean }) {
           >
             <span className={cx(
               "absolute w-5 h-0.5 rounded-full transition-all duration-300",
-              isTransparent ? "bg-paper" : "bg-forest",
+              isTransparent ? "bg-surface" : "bg-forest",
               isMobileMenuOpen ? "rotate-45 translate-y-0" : "-translate-y-1.5"
             )} />
             <span className={cx(
               "absolute w-5 h-0.5 rounded-full transition-all duration-300",
-              isTransparent ? "bg-paper" : "bg-forest",
+              isTransparent ? "bg-surface" : "bg-forest",
               isMobileMenuOpen ? "opacity-0" : "opacity-100"
             )} />
             <span className={cx(
               "absolute w-5 h-0.5 rounded-full transition-all duration-300",
-              isTransparent ? "bg-paper" : "bg-forest",
+              isTransparent ? "bg-surface" : "bg-forest",
               isMobileMenuOpen ? "-rotate-45 translate-y-0" : "translate-y-1.5"
             )} />
           </button>
@@ -115,7 +110,7 @@ export function Navbar({ overlay = false }: { overlay?: boolean }) {
       {/* MOBILE MENU OVERLAY */}
       <div
         className={cx(
-          "fixed inset-0 bg-forest/70 z-40 transition-opacity duration-300 md:hidden",
+          "fixed inset-0 bg-dark-alt/70 z-40 transition-opacity duration-300 md:hidden",
           isMobileMenuOpen ? "opacity-100" : "opacity-0 pointer-events-none"
         )}
         onClick={closeMobileMenu}
@@ -124,7 +119,7 @@ export function Navbar({ overlay = false }: { overlay?: boolean }) {
       {/* MOBILE MENU DRAWER */}
       <div
         className={cx(
-          "fixed top-0 right-0 h-full w-72 bg-paper border-l border-line z-40 transition-transform duration-300 ease-out md:hidden flex flex-col",
+          "fixed top-0 right-0 h-full w-72 bg-surface border-l border-line z-40 transition-transform duration-300 ease-out md:hidden flex flex-col",
           isMobileMenuOpen ? "translate-x-0" : "translate-x-full"
         )}
       >
@@ -138,7 +133,7 @@ export function Navbar({ overlay = false }: { overlay?: boolean }) {
                 "text-lg font-medium py-3 px-4 rounded-md transition-colors",
                 (href === '/' ? pathname === '/' : pathname.startsWith(href))
                   ? "text-forest bg-leaf/50"
-                  : "text-forest hover:bg-sand"
+                  : "text-forest hover:bg-ground"
               )}
             >
               {label}
@@ -150,7 +145,7 @@ export function Navbar({ overlay = false }: { overlay?: boolean }) {
           <Link
             href={TICKET_LINK}
             onClick={closeMobileMenu}
-            className="block w-full text-center px-5 py-3 rounded-pill font-semibold bg-forest text-paper hover:bg-ink-soft transition-colors text-lg"
+            className="block w-full text-center px-5 py-3 rounded-pill font-semibold bg-dark-alt text-surface hover:bg-dark-alt-hover transition-colors text-lg"
           >
             Get Tickets
           </Link>

@@ -46,7 +46,7 @@ export default function Page() {
       <Hero />
 
       {/* 2. THE INTRO (The "Why") */}
-      <section className="py-16 md:py-24 px-6 md:px-16 bg-sand">
+      <section className="py-16 md:py-24 px-6 md:px-16 bg-ground">
         <div className="max-w-3xl mx-auto text-center flex flex-col gap-4 mb-16">
           <p className="font-display text-heading-2 md:text-[32px] md:leading-[1.25] text-forest">
             Evolve is a festival and a social movement, bringing people together to share knowledge, wisdom, and community to support culture change for a better world.
@@ -81,28 +81,28 @@ export default function Page() {
       </section>
 
       {/* 3. UPCOMING EVENT SPOTLIGHT */}
-      {/* <section id="events" className="py-20 px-6 bg-forest text-paper">
+      {/* <section id="events" className="py-20 px-6 bg-dark-alt text-surface">
         <div className="max-w-5xl mx-auto">
           <div className="flex flex-col items-center text-center mb-12">
             <span className="label !text-leaf mb-2">Join the next gathering</span>
             <h2 className="font-display text-heading-1 md:text-display">Evolve Festival 2026</h2>
           </div>
 
-          <div className="rounded-md p-8 md:p-12 border border-paper/20 hover:border-paper/50 transition-colors relative overflow-hidden group">
+          <div className="rounded-md p-8 md:p-12 border border-surface/20 hover:border-surface/50 transition-colors relative overflow-hidden group">
             <div className="relative z-10 flex flex-col md:flex-row justify-between items-center gap-8">
               <div className="text-center md:text-left">
                 <h3 className="font-display text-heading-2 md:text-heading-1 mb-2">Gilwell Park, Gembrook</h3>
-                <p className="text-xl text-paper mb-4">March 6th - 9th, 2026</p>
+                <p className="text-xl text-surface mb-4">March 6th - 9th, 2026</p>
                 <div className="flex flex-wrap gap-2 justify-center md:justify-start">
-                  <span className="px-3 py-1 border border-paper/30 rounded-sm text-small">Camping</span>
-                  <span className="px-3 py-1 border border-paper/30 rounded-sm text-small">Workshops</span>
-                  <span className="px-3 py-1 border border-paper/30 rounded-sm text-small">Music</span>
-                  <span className="px-3 py-1 border border-paper/30 rounded-sm text-small">Ritual</span>
+                  <span className="px-3 py-1 border border-surface/30 rounded-sm text-small">Camping</span>
+                  <span className="px-3 py-1 border border-surface/30 rounded-sm text-small">Workshops</span>
+                  <span className="px-3 py-1 border border-surface/30 rounded-sm text-small">Music</span>
+                  <span className="px-3 py-1 border border-surface/30 rounded-sm text-small">Ritual</span>
                 </div>
               </div>
               <Link
                 href="/mar-2026"
-                className="btn btn-sun px-8 py-4 text-lg whitespace-nowrap"
+                className="btn btn-warm px-8 py-4 text-lg whitespace-nowrap"
               >
                 View Event Details
               </Link>
@@ -115,7 +115,7 @@ export default function Page() {
       <ValuesGrid />
 
       {/* 5. MOMENTS & HISTORY (The Gallery) */}
-      <section className="pt-16 md:pt-24 pb-0 px-6 md:px-16 bg-sand">
+      <section className="pt-16 md:pt-24 pb-0 px-6 md:px-16 bg-ground">
         <div className="max-w-6xl mx-auto">
           <div className="grid md:grid-cols-2 gap-10">
             <div>

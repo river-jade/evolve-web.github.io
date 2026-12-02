@@ -128,7 +128,7 @@ export default function Page() {
       <Navbar overlay={true} />
 
       {/* HERO */}
-      <section className="relative overflow-hidden bg-forest text-paper pt-36 pb-20 md:pt-44 md:pb-28 px-6">
+      <section className="relative overflow-hidden bg-dark-alt text-surface pt-36 pb-20 md:pt-44 md:pb-28 px-6">
         <img
           src="/brand/evolve-mark-single-sand.svg"
           alt=""
@@ -140,17 +140,17 @@ export default function Page() {
           <h1 className="font-display text-heading-1 md:text-display title">
             Evolve 2027: help shape what we do next
           </h1>
-          <p className="text-lg text-paper/90 max-w-2xl">{summary}</p>
-          <ul className="w-full max-w-xl rounded-md border border-paper/25 px-6 py-5 flex flex-col gap-2 text-left">
+          <p className="text-lg text-surface/90 max-w-2xl">{summary}</p>
+          <ul className="w-full max-w-xl rounded-md border border-surface/25 px-6 py-5 flex flex-col gap-2 text-left">
             <li><strong className="font-semibold">Sunday 6 December 2026, 12pm AEDT</strong></li>
             <li>120 minutes on Zoom</li>
             <li>Hosted by the Evolve Vision Council: River, Chloe, Craig and Kate</li>
             <li>With supportive facilitation on the day from Kaz T. Anderson and Zoe Enticott</li>
           </ul>
-          <a className="btn btn-sun px-8" href="#join">
+          <a className="btn btn-warm px-8" href="#join">
             Save the date
           </a>
-          <p className="text-small text-paper/80">
+          <p className="text-small text-surface/80">
             There is nothing to commit to by coming. Come, connect and have your say.
           </p>
         </div>
@@ -176,7 +176,7 @@ export default function Page() {
                 <li key={label} className="relative text-small text-ink-soft">
                   <span
                     aria-hidden="true"
-                    className={`absolute -left-[31px] top-1 h-3 w-3 rounded-pill border-2 border-sand ${i === timeline.length - 1 ? 'bg-forest' : 'bg-sage'}`}
+                    className={`absolute -left-[31px] top-1 h-3 w-3 rounded-pill border-2 border-ground ${i === timeline.length - 1 ? 'bg-forest' : 'bg-sage'}`}
                   />
                   {href ? (
                     <Link href={href} target="_blank" rel="noopener" className="text-link !font-normal text-ink-soft">
@@ -287,7 +287,7 @@ export default function Page() {
             <p className="label text-center">Running order</p>
             <ol className="flex flex-wrap justify-center gap-2">
               {runningOrder.map((step, i) => (
-                <li key={step} className="rounded-pill border border-line bg-paper px-4 py-2 text-small">
+                <li key={step} className="rounded-pill border border-line bg-surface px-4 py-2 text-small">
                   <span className="text-sage font-semibold mr-2">{i + 1}</span>
                   {step}
                 </li>
@@ -461,7 +461,7 @@ export default function Page() {
 
       {/* Join us on 6 December */}
       <section id="join" className="py-12 md:py-16 px-6 md:px-16 scroll-mt-24" aria-labelledby="join-heading">
-        <div className="relative overflow-hidden max-w-3xl mx-auto rounded-md bg-forest text-paper px-6 py-12 md:px-12 flex flex-col items-center text-center gap-6">
+        <div className="relative overflow-hidden max-w-3xl mx-auto rounded-md bg-dark-alt text-surface px-6 py-12 md:px-12 flex flex-col items-center text-center gap-6">
           <img
             src="/brand/evolve-mark-single-sand.svg"
             alt=""
@@ -469,7 +469,7 @@ export default function Page() {
             className="spiral-pattern -left-32 -bottom-40 w-[420px] max-w-none"
           />
           <h2 id="join-heading" className="relative font-display text-heading-1">Join us on 6 December</h2>
-          <p className="relative text-paper/90">
+          <p className="relative text-surface/90">
             We would value your company and your voice as we shape Evolve 2027 together.
           </p>
           <dl className="relative w-full max-w-xl grid gap-3 text-left">
@@ -482,7 +482,7 @@ export default function Page() {
                     href={MEET_URL}
                     target="_blank"
                     rel="noopener"
-                    className="underline decoration-leaf decoration-2 underline-offset-4 hover:decoration-paper"
+                    className="underline decoration-leaf decoration-2 underline-offset-4 hover:decoration-surface"
                   >
                     Zoom
                   </a>
@@ -498,7 +498,7 @@ export default function Page() {
                 'We intend to record. The session is as much about connection as content, so please come live if you can.',
               ],
             ].map(([dt, dd]) => (
-              <div key={String(dt)}className="grid sm:grid-cols-[9rem_1fr] gap-1 sm:gap-4 border-b border-paper/15 pb-3 last:border-0">
+              <div key={String(dt)}className="grid sm:grid-cols-[9rem_1fr] gap-1 sm:gap-4 border-b border-surface/15 pb-3 last:border-0">
                 <dt className="label !text-leaf sm:pt-1">{dt}</dt>
                 <dd>{dd}</dd>
               </div>
@@ -506,24 +506,24 @@ export default function Page() {
           </dl>
           <div className="relative flex flex-col items-center gap-3">
             {MEET_URL && (
-              <a className="btn btn-sun px-8" href={MEET_URL} target="_blank" rel="noopener">
+              <a className="btn btn-warm px-8" href={MEET_URL} target="_blank" rel="noopener">
                 Join on Zoom
               </a>
             )}
-            <p className="text-small text-paper/80">
+            <p className="text-small text-surface/80">
               Save the date:{' '}
               <a
                 href={googleCalendarUrl}
                 target="_blank"
                 rel="noopener"
-                className="underline decoration-leaf decoration-2 underline-offset-4 hover:decoration-paper"
+                className="underline decoration-leaf decoration-2 underline-offset-4 hover:decoration-surface"
               >
                 Google Calendar
               </a>{' '}
               /{' '}
               <a
                 href={ICS_PATH}
-                className="underline decoration-leaf decoration-2 underline-offset-4 hover:decoration-paper"
+                className="underline decoration-leaf decoration-2 underline-offset-4 hover:decoration-surface"
               >
                 Apple or Outlook (.ics)
               </a>

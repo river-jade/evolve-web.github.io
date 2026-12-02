@@ -74,7 +74,7 @@ export const WorkshopList = ({ workshops, year, scheduleEvents }: { workshops: W
           <li
             key={workshop_slug}
             id={workshop_slug}
-            className="relative flex gap-4 p-4 rounded-md border border-transparent scroll-mt-32 transition-colors duration-200 hover:bg-paper hover:border-line overflow-hidden group/card"
+            className="relative flex gap-4 p-4 rounded-md border border-transparent scroll-mt-32 transition-colors duration-200 hover:bg-surface hover:border-line overflow-hidden group/card"
           >
             {/* --- FLASH LAYER --- 
                 This sits on top. It appears instantly, then fades out slowly (2s) when isHighlighted becomes false.

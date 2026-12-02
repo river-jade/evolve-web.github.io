@@ -86,7 +86,7 @@ const MailchimpForm = () => {
                     type="text"
                     name="FNAME"
                     id="FNAME"
-                    className="p-2 text-small bg-paper border border-line rounded-sm focus:ring-forest focus:border-forest"
+                    className="p-2 text-small bg-surface border border-line rounded-sm focus:ring-forest focus:border-forest"
                     onChange={(e) => setFirstName(e.target.value)}
                     value={firstName} // Added value binding
                 />
@@ -99,7 +99,7 @@ const MailchimpForm = () => {
                     type="text"
                     name="LNAME"
                     id="LNAME"
-                    className="p-2 text-small bg-paper border border-line rounded-sm focus:ring-forest focus:border-forest"
+                    className="p-2 text-small bg-surface border border-line rounded-sm focus:ring-forest focus:border-forest"
                     onChange={(e) => setLastName(e.target.value)}
                     value={lastName} // Added value binding
                 />
@@ -116,7 +116,7 @@ const MailchimpForm = () => {
                     name="EMAIL"
                     id="EMAIL"
                     placeholder="Enter your email"
-                    className="p-3 text-small bg-paper border border-line rounded-sm focus:ring-forest focus:border-forest w-full"
+                    className="p-3 text-small bg-surface border border-line rounded-sm focus:ring-forest focus:border-forest w-full"
                     required
                     onChange={(e) => setEmail(e.target.value)}
                     value={email} // Added value binding
@@ -146,7 +146,7 @@ const MailchimpForm = () => {
       </div>
 
       <div
-        className={cx('error', status === 'error' ? '' : 'hidden', 'mt-4 pl-3 border-l-4 border-coral text-forest text-small')}
+        className={cx('error', status === 'error' ? '' : 'hidden', 'mt-4 pl-3 border-l-4 border-accent-hot text-forest text-small')}
       >
         <p>
           There was an error subscribing you: <span dangerouslySetInnerHTML={{ __html: error || 'Please check your email address and try again.' }} />

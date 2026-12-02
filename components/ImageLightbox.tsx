@@ -7,7 +7,7 @@ import { Icon } from './Icon'
 export type LightboxImage = { src: string; alt: string }
 
 const overlayButton =
-  'flex items-center justify-center w-11 h-11 rounded-pill border border-paper/40 text-paper hover:bg-paper/15 transition-colors disabled:opacity-30 disabled:hover:bg-transparent'
+  'flex items-center justify-center w-11 h-11 rounded-pill border border-surface/40 text-surface hover:bg-surface/15 transition-colors disabled:opacity-30 disabled:hover:bg-transparent'
 
 /**
  * Full-screen view of one image, styled like the photo gallery's lightbox.
@@ -49,12 +49,12 @@ export function LightboxOverlay({
       role="dialog"
       aria-modal="true"
       aria-label={image.alt}
-      className="fixed inset-0 z-[1000] flex items-center justify-center bg-forest/90 p-6"
+      className="fixed inset-0 z-[1000] flex items-center justify-center bg-dark-alt/90 p-6"
       onClick={onClose}
     >
       <div className="flex max-w-full max-h-full flex-col items-center gap-4" onClick={(e) => e.stopPropagation()}>
         <div className="flex w-full items-center justify-between gap-4">
-          <p className="text-small text-paper/80 tabular-nums" aria-live="polite">
+          <p className="text-small text-surface/80 tabular-nums" aria-live="polite">
             {many ? `${index + 1} of ${images.length}` : ''}
           </p>
           <button type="button" onClick={onClose} aria-label="Close" title="Esc" autoFocus className={overlayButton}>
@@ -64,7 +64,7 @@ export function LightboxOverlay({
         <img
           src={image.src}
           alt={image.alt}
-          className="block max-w-full max-h-[75vh] w-auto h-auto rounded-md bg-paper"
+          className="block max-w-full max-h-[75vh] w-auto h-auto rounded-md bg-surface"
         />
         {many && (
           <div className="flex items-center gap-4">

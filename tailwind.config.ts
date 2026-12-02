@@ -1,18 +1,25 @@
 import type { Config } from "tailwindcss";
+import plugin from "tailwindcss/plugin";
+import { colors as brandColors, hexToRgbChannels } from "./lib/brand";
 
-// Brand tokens from brand/colours-type-spacing.json
-const brand = {
-    forest: "#123D32",
-    sage: "#5C8A6E",
-    leaf: "#A7C7A0",
-    sand: "#F5EBD7",
-    paper: "#FBF6EA",
-    sun: "#F4A261",
-    coral: "#E76F51",
-    "ink-soft": "#2B4A42",
-    label: "#2F5646",
-    line: "#E5D8BC",
-};
+// Every colour token becomes CSS variables on :root, and the Tailwind
+// colour reads the variable, so changing lib/brand.ts recolours the site.
+const brand = Object.fromEntries(
+    Object.keys(brandColors).map((name) => [name, `rgb(var(--${name}-rgb) / <alpha-value>)`])
+) as Record<keyof typeof brandColors, string>;
+
+const brandVariables = plugin(({ addBase }) => {
+    addBase({
+        ":root": Object.fromEntries(
+            Object.entries(brandColors).flatMap(([name, hex]) => [
+                [`--${name}`, hex],
+                [`--${name}-rgb`, hexToRgbChannels(hex)],
+            ])
+        ),
+    });
+});
+
+const v = (name: keyof typeof brandColors) => `var(--${name})`;
 
 const config: Config = {
     content: [
@@ -49,20 +56,20 @@ const config: Config = {
             typography: {
                 DEFAULT: {
                     css: {
-                        "--tw-prose-body": brand.forest,
-                        "--tw-prose-headings": brand.forest,
-                        "--tw-prose-lead": brand["ink-soft"],
-                        "--tw-prose-links": brand.forest,
-                        "--tw-prose-bold": brand.forest,
-                        "--tw-prose-counters": brand.label,
-                        "--tw-prose-bullets": brand.sage,
-                        "--tw-prose-hr": brand.line,
-                        "--tw-prose-quotes": brand.forest,
-                        "--tw-prose-quote-borders": brand.sage,
-                        "--tw-prose-captions": brand["ink-soft"],
-                        "--tw-prose-code": brand.forest,
-                        "--tw-prose-th-borders": brand.line,
-                        "--tw-prose-td-borders": brand.line,
+                        "--tw-prose-body": v("forest"),
+                        "--tw-prose-headings": v("forest"),
+                        "--tw-prose-lead": v("ink-soft"),
+                        "--tw-prose-links": v("forest"),
+                        "--tw-prose-bold": v("forest"),
+                        "--tw-prose-counters": v("label"),
+                        "--tw-prose-bullets": v("sage"),
+                        "--tw-prose-hr": v("line"),
+                        "--tw-prose-quotes": v("forest"),
+                        "--tw-prose-quote-borders": v("sage"),
+                        "--tw-prose-captions": v("ink-soft"),
+                        "--tw-prose-code": v("forest"),
+                        "--tw-prose-th-borders": v("line"),
+                        "--tw-prose-td-borders": v("line"),
                         fontSize: "16px",
                         lineHeight: "1.5",
                     },
@@ -72,6 +79,7 @@ const config: Config = {
     },
     plugins: [
         require('@tailwindcss/typography'),
+        brandVariables,
     ],
 };
 export default config;

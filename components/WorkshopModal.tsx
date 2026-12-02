@@ -36,7 +36,7 @@ export const WorkshopModal = ({ workshop, onClose, onFacilitatorClick, year }: P
                             <img
                                 src={workshop.facilitator.image ? `/images/facilitator-images/${workshop.facilitator.image}` : PLACEHOLDER_IMAGE}
                                 alt=""
-                                className="w-8 h-8 rounded-pill object-cover bg-sand"
+                                className="w-8 h-8 rounded-pill object-cover bg-ground"
                             />
                             {workshop.facilitator.name}
                         </button>

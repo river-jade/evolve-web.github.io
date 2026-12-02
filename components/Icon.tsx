@@ -2,7 +2,7 @@ import type { SVGProps } from 'react'
 
 /**
  * Line icons drawn for Evolve. They take the current text colour, so set
- * the colour on the parent (forest on light grounds, paper on forest).
+ * the colour on the parent (forest on light grounds, surface on dark).
  */
 const paths = {
   // Learning, growing: a seedling
