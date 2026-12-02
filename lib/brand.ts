@@ -19,13 +19,13 @@ export const colors = {
   leaf: '#A7C7A0', // light green fills, forest text only
 
   // Roles
-  ground: '#F5EBD7', // Sand: the page
-  surface: '#FBF6EA', // Paper: cards and panels, and text on dark
-  'accent-warm': '#F4A261', // Sun: highlight on dark, spiral arm on dark
+  ground: '#ECEBE6', // Mist: the page
+  surface: '#F8F7F3', // Moon: cards and panels, and text on dark
+  'accent-warm': '#E08A3C', // Firelight: highlight on dark, spiral arm on dark
   'accent-hot': '#E76F51', // Coral: highlight on light, spiral arm on light
-  'dark-alt': forest, // primary buttons, dark bands, photo overlays
-  'dark-alt-hover': '#2B4A42', // hover state for dark-alt buttons
-  'label-on-dark': '#A7C7A0', // small labels on dark-alt; leaf unless a palette needs more contrast
+  'dark-alt': '#34506E', // Dusk: primary buttons, dark bands, photo overlays
+  'dark-alt-hover': '#43627F', // hover state for dark-alt buttons (Moon text 6:1)
+  'label-on-dark': '#B1CFAA', // small labels on dark-alt; leaf lifted slightly, 4.9:1 on Dusk
 
   // Text and lines on light grounds
   'ink-soft': '#2B4A42', // secondary body text
@@ -38,7 +38,7 @@ export const colors = {
 // How strongly dark-alt is laid over photos behind surface text (hero).
 // Raise it if a palette's dark-alt is lighter, so the worst case (surface
 // text over a white sky) stays at 4.5:1.
-export const photoOverlayOpacity = 0.7
+export const photoOverlayOpacity = 0.8 // Dusk is lighter than forest; 0.8 keeps 4.5:1
 
 export type ColorName = keyof typeof colors
 
