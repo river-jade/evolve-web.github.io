@@ -19,10 +19,10 @@ export const colors = {
   leaf: '#A7C7A0', // light green fills, forest text only
 
   // Roles
-  ground: '#F5EBD7', // Sand: the page
-  surface: '#FBF6EA', // Paper: cards and panels, and text on dark
-  'accent-warm': '#F4A261', // Sun: highlight on dark, spiral arm on dark
-  'accent-hot': '#E76F51', // Coral: highlight on light, spiral arm on light
+  ground: '#ECE8DF', // Stone: the page
+  surface: '#F8F6F1', // Chalk: cards and panels, and text on dark
+  'accent-warm': '#D29539', // Ochre: highlight on dark, spiral arm on dark. Too light for text on light grounds
+  'accent-hot': '#C85A3C', // Ember: highlight on light, spiral arm on light
   'dark-alt': forest, // primary buttons, dark bands, photo overlays
   'dark-alt-hover': '#2B4A42', // hover state for dark-alt buttons
   'label-on-dark': '#A7C7A0', // small labels on dark-alt; leaf unless a palette needs more contrast
