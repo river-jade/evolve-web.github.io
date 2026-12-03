@@ -2,14 +2,15 @@ import Link from 'next/link'
 
 export function Hero() {
   return (
-    <div className="relative w-full min-h-[90vh] flex items-center justify-center overflow-hidden bg-dark-alt text-surface">
+    <div className="hero relative w-full flex items-center justify-center overflow-hidden bg-dark-alt text-surface">
       {/* Background photo */}
       <div
         className="absolute inset-0 z-0"
         style={{
           backgroundImage: "url('/images/bell-park-2025/image-4.jpg')",
           backgroundSize: 'cover',
-          backgroundPosition: 'center'
+          // Keep the treetops and sky; any crop comes off the bottom
+          backgroundPosition: 'center top'
         }}
       />
 
@@ -20,7 +21,7 @@ export function Hero() {
       />
 
       {/* Content */}
-      <div className="relative z-20 text-center px-6 max-w-4xl mx-auto flex flex-col items-center gap-6 pt-28 pb-16">
+      <div className="relative z-20 text-center px-6 max-w-4xl mx-auto flex flex-col items-center gap-6 pt-28 pb-10 md:pb-14">
         <h1 className="font-display text-heading-1 sm:text-display lg:text-[72px] lg:leading-[1.05] text-surface">
           Come as a participant,<br className="hidden sm:inline" />{' '}
           leave as a contributor.

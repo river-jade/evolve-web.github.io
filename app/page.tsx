@@ -3,10 +3,27 @@
 import { Navbar } from 'components/Navbar'
 import { Hero } from 'components/Hero'
 import { ValuesGrid } from 'components/ValuesGrid'
+import { PhotoStrip, type StripPhoto } from 'components/PhotoStrip'
 import ImageGallery from 'components/Gallery'
 import { PastEventsCompact } from 'components/PastEventsList'
 import Link from 'next/link'
 import { Icon } from 'components/Icon'
+
+// The moving strip under the hero
+const stripPhotos: StripPhoto[] = [
+  { src: '/images/gilwell-park-2026/opening-ceremony-spiral-3.jpeg', alt: 'People holding hands and laughing in the opening ceremony spiral dance', width: 1024, height: 768 },
+  { src: '/images/gilwell-park-2026/mandala-close-up.jpeg', alt: 'Stones, pine cones and flowers in the mandala, close up', width: 768, height: 1024 },
+  { src: '/images/gilwell-park-2026/lounge-at-dusk.JPG', alt: 'The lounge tent at dusk, glowing with string lights', width: 1024, height: 768 },
+  { src: '/images/gilwell-park-2026/opening-ceremony-spiral-2.jpeg', alt: 'A smiling dancer in the opening ceremony spiral', width: 768, height: 1024 },
+  { src: '/images/gilwell-park-2026/workshop.jpg', alt: 'People sitting in a circle for a workshop among the trees', width: 1024, height: 574 },
+  { src: '/images/gilwell-park-2026/open-mic-melody-moon.JPG', alt: 'Melody Moon singing and playing guitar under pink lights', width: 768, height: 1024 },
+  { src: '/images/gilwell-park-2026/mandala-whole.jpeg', alt: 'A flower-shaped mandala made from bark, ferns and stones', width: 1024, height: 768 },
+  { src: '/images/gilwell-park-2026/pot-luck.JPG', alt: 'People gathering around a long table for the pot luck', width: 768, height: 1024 },
+  { src: '/images/gilwell-park-2026/opening-ceremony.jpeg', alt: 'People gathered on the grass for the opening ceremony', width: 1024, height: 768 },
+  { src: '/images/gilwell-park-2026/bridge-in-forest.JPG', alt: 'A footbridge leading into the forest', width: 768, height: 1024 },
+  { src: '/images/gilwell-park-2026/open-mic.jpg', alt: 'The open mic tent lit in purple and gold', width: 1024, height: 576 },
+  { src: '/images/gilwell-park-2026/closing-ceremony.jpg', alt: 'The closing ceremony circle under tall trees', width: 1024, height: 771 },
+]
 
 export default function Page() {
 
@@ -44,6 +61,7 @@ export default function Page() {
       {/* 1. VISUAL HERO (Includes Navigation) */}
       <Navbar overlay={true} />
       <Hero />
+      <PhotoStrip photos={stripPhotos} />
 
       {/* 2. THE INTRO (The "Why") */}
       <section className="py-16 md:py-24 px-6 md:px-16 bg-ground">
