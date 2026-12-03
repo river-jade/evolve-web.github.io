@@ -49,7 +49,7 @@ export default function Modal({ isOpen, onClose, children, title }: ModalProps) 
         <div className="fixed inset-0 z-50 flex items-end md:items-center justify-center">
             {/* Backdrop */}
             <div
-                className="absolute inset-0 bg-forest/70 backdrop-blur-sm transition-opacity"
+                className="absolute inset-0 bg-dark-alt/70 backdrop-blur-sm transition-opacity"
                 onClick={handleBackdropClick}
                 aria-hidden="true"
             />
@@ -59,13 +59,13 @@ export default function Modal({ isOpen, onClose, children, title }: ModalProps) 
                 ref={modalRef}
                 className="
                 relative w-full md:w-auto md:min-w-[500px] md:max-w-2xl max-h-[85vh] 
-                bg-paper text-forest overflow-hidden flex flex-col
+                bg-surface text-forest overflow-hidden flex flex-col
                 rounded-t-md md:rounded-md
                 animate-in slide-in-from-bottom-10 fade-in duration-300
             "
             >
                 {/* Header */}
-                <div className="flex items-center justify-between gap-4 px-6 py-4 border-b border-line bg-sand">
+                <div className="flex items-center justify-between gap-4 px-6 py-4 border-b border-line bg-ground">
                     <h2 className="font-display text-heading-2 text-forest line-clamp-1">{title}</h2>
                     <button
                         onClick={onClose}

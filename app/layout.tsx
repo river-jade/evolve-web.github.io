@@ -35,7 +35,7 @@ export default function RootLayout({
     <html
       lang="en"
       className={cx(
-        'text-forest bg-sand font-sans',
+        'text-forest bg-ground font-sans',
         displayFont.variable,
         sansFont.variable,
       )}

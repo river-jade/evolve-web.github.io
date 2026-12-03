@@ -45,7 +45,7 @@ export default async function Page({ params, searchParams }:
         {backText}
       </Link>
       <div className="flex flex-col md:flex-row gap-10 md:gap-14 items-start">
-        <div className="w-full md:w-96 shrink-0 bg-paper border border-line rounded-md overflow-hidden">
+        <div className="w-full md:w-96 shrink-0 bg-surface border border-line rounded-md overflow-hidden">
           <Image
             src={imageSrc}
             alt={facilitator.name}

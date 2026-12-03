@@ -27,8 +27,8 @@ export const EventCard = ({
 
     // Styles
     const containerClass = isBreak
-        ? `bg-sand border-line text-ink-soft italic ${isMobile ? 'p-4 border-l-4 rounded-sm' : 'h-full p-3 rounded-md text-center justify-center min-h-[60px] text-small'}`
-        : `transition-colors ${isMobile ? 'p-4 border-l-4 border-sage rounded-sm bg-paper' : 'bg-leaf/25 hover:bg-leaf/50 h-full p-3 rounded-md min-h-[120px] flex flex-col justify-between'}`
+        ? `bg-ground border-line text-ink-soft italic ${isMobile ? 'p-4 border-l-4 rounded-sm' : 'h-full p-3 rounded-md text-center justify-center min-h-[60px] text-small'}`
+        : `transition-colors ${isMobile ? 'p-4 border-l-4 border-sage rounded-sm bg-surface' : 'bg-leaf/25 hover:bg-leaf/50 h-full p-3 rounded-md min-h-[120px] flex flex-col justify-between'}`
 
     const titleClass = "font-semibold text-body text-forest leading-tight mb-1 block"
 

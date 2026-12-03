@@ -8,7 +8,7 @@ export const FestivalPromo = () => {
       <Link
         href="/mar-2026"
         className={cx(`
-          relative flex flex-col overflow-hidden rounded-md bg-forest text-paper px-6
+          relative flex flex-col overflow-hidden rounded-md bg-dark-alt text-surface px-6
         `)}
       >
         <img

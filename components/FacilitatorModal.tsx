@@ -28,7 +28,7 @@ export const FacilitatorModal = ({ facilitator, onClose, year, activeDay }: Prop
                             <img
                                 src={facilitator.image ? `/images/facilitator-images/${facilitator.image}` : PLACEHOLDER_IMAGE}
                                 alt={facilitator.name}
-                                className="w-full aspect-square object-cover rounded-md bg-sand"
+                                className="w-full aspect-square object-cover rounded-md bg-ground"
                             />
                         </div>
                         <div className="flex-1">

@@ -119,8 +119,8 @@ export const ScheduleGrid = ({ events, workshops, year }: Props) => {
               key={day}
               onClick={() => setActiveDay(day)}
               className={`px-6 py-2 rounded-pill font-semibold border transition-colors ${activeDay === day
-                ? 'bg-forest border-forest text-paper'
-                : 'bg-paper border-line text-forest hover:bg-leaf/40'
+                ? 'bg-dark-alt border-dark-alt text-surface'
+                : 'bg-surface border-line text-forest hover:bg-leaf/40'
                 }`}
             >
               {day}
@@ -152,8 +152,8 @@ export const ScheduleGrid = ({ events, workshops, year }: Props) => {
 
           return (
             <div key={time} className="relative">
-              <div className="sticky top-0 z-10 py-2 bg-sand/95 backdrop-blur-sm border-b border-line mb-3">
-                <span className="inline-block bg-forest text-paper text-small font-semibold px-3 py-1 rounded-pill">
+              <div className="sticky top-0 z-10 py-2 bg-ground/95 backdrop-blur-sm border-b border-line mb-3">
+                <span className="inline-block bg-dark-alt text-surface text-small font-semibold px-3 py-1 rounded-pill">
                   {time}
                 </span>
               </div>
@@ -189,7 +189,7 @@ export const ScheduleGrid = ({ events, workshops, year }: Props) => {
       </div>
 
       {/* --- DESKTOP VIEW (Horizontal Grid) --- */}
-      <div className="hidden md:block overflow-x-auto pb-12 border border-line rounded-md bg-paper">
+      <div className="hidden md:block overflow-x-auto pb-12 border border-line rounded-md bg-surface">
         <div
           className="grid gap-0"
           style={{
@@ -198,16 +198,16 @@ export const ScheduleGrid = ({ events, workshops, year }: Props) => {
           }}
         >
           {/* Header Row */}
-          <div className="sticky top-0 z-20 bg-forest p-4 text-right font-semibold text-leaf text-label uppercase tracking-[0.3em]"
+          <div className="sticky top-0 z-20 bg-dark-alt p-4 text-right font-semibold text-label-on-dark text-label uppercase tracking-[0.3em]"
             style={{ gridRow: 1, gridColumn: 1 }}
           >
             Time
           </div>
           {venues.map((venue, vi) => (
-            <div key={venue} className="sticky top-0 z-20 bg-forest p-4 text-center border-l border-paper/20"
+            <div key={venue} className="sticky top-0 z-20 bg-dark-alt p-4 text-center border-l border-surface/20"
               style={{ gridRow: 1, gridColumn: vi + 2 }}
             >
-              <h3 className="!m-0 font-display text-xl !text-paper leading-tight">{venue}</h3>
+              <h3 className="!m-0 font-display text-xl !text-surface leading-tight">{venue}</h3>
             </div>
           ))}
 
@@ -218,7 +218,7 @@ export const ScheduleGrid = ({ events, workshops, year }: Props) => {
             return [
               // Time Column
               <div key={`time-${time}`}
-                className="text-right py-4 pr-4 tabular-nums font-semibold text-label text-small border-t border-line bg-sand/50"
+                className="text-right py-4 pr-4 tabular-nums font-semibold text-label text-small border-t border-line bg-ground/50"
                 style={{ gridRow: row, gridColumn: 1 }}
               >
                 {time}

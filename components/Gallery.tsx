@@ -85,7 +85,7 @@ function ImageGallery({
   }, [hasSelection]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const navButton =
-    'absolute flex items-center justify-center w-11 h-11 rounded-pill border border-paper/40 text-paper hover:bg-paper/15 transition-colors';
+    'absolute flex items-center justify-center w-11 h-11 rounded-pill border border-surface/40 text-surface hover:bg-surface/15 transition-colors';
 
   return (
     <div>
@@ -112,7 +112,7 @@ function ImageGallery({
             type="button"
             onClick={() => setExpanded((e) => !e)}
             aria-expanded={expanded}
-            className="btn border border-forest text-forest hover:bg-forest hover:text-paper"
+            className="btn border border-forest text-forest hover:bg-forest hover:text-surface"
           >
             {expanded ? 'Show fewer' : `Show all ${images.length} photos`}
           </button>
@@ -123,7 +123,7 @@ function ImageGallery({
         <div
           role="dialog"
           aria-modal="true"
-          className="not-prose fixed inset-0 z-[1000] flex items-center justify-center bg-forest/90 p-6"
+          className="not-prose fixed inset-0 z-[1000] flex items-center justify-center bg-dark-alt/90 p-6"
           onClick={close}
         >
           {/* Stop click-from-image closing the modal */}

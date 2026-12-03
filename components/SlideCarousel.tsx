@@ -67,7 +67,7 @@ export function SlideCarousel({ slides, label }: { slides: Slide[]; label: strin
             goTo(index + 1)
           }
         }}
-        className="flex overflow-x-auto snap-x snap-mandatory rounded-md border border-line bg-forest [scrollbar-width:none] [&::-webkit-scrollbar]:hidden focus:outline-none focus-visible:ring-2 focus-visible:ring-forest"
+        className="flex overflow-x-auto snap-x snap-mandatory rounded-md border border-line bg-dark-alt [scrollbar-width:none] [&::-webkit-scrollbar]:hidden focus:outline-none focus-visible:ring-2 focus-visible:ring-forest"
       >
         {slides.map((slide, i) => (
           <li
@@ -100,7 +100,7 @@ export function SlideCarousel({ slides, label }: { slides: Slide[]; label: strin
           onClick={() => goTo(index - 1)}
           disabled={index === 0}
           aria-label="Previous slide"
-          className="flex h-10 w-10 items-center justify-center rounded-pill border border-line bg-paper text-forest transition-colors hover:bg-leaf/50 disabled:opacity-40 disabled:hover:bg-paper"
+          className="flex h-10 w-10 items-center justify-center rounded-pill border border-line bg-surface text-forest transition-colors hover:bg-leaf/50 disabled:opacity-40 disabled:hover:bg-surface"
         >
           <Icon name="chevronLeft" size={18} />
         </button>
@@ -112,7 +112,7 @@ export function SlideCarousel({ slides, label }: { slides: Slide[]; label: strin
           onClick={() => goTo(index + 1)}
           disabled={index === slides.length - 1}
           aria-label="Next slide"
-          className="flex h-10 w-10 items-center justify-center rounded-pill border border-line bg-paper text-forest transition-colors hover:bg-leaf/50 disabled:opacity-40 disabled:hover:bg-paper"
+          className="flex h-10 w-10 items-center justify-center rounded-pill border border-line bg-surface text-forest transition-colors hover:bg-leaf/50 disabled:opacity-40 disabled:hover:bg-surface"
         >
           <Icon name="chevronRight" size={18} />
         </button>

@@ -3,37 +3,28 @@
 @tailwind utilities;
 
 /*
- * Evolve brand tokens (brand/colours-type-spacing.json).
- * Forest and sand do most of the work; coral and sun are accents,
- * one highlight per layout and never as text on sand or paper.
+ * Evolve colour tokens are defined in lib/brand.ts, which tailwind.config.ts
+ * writes onto :root as --forest, --ground, --surface, --accent-warm,
+ * --accent-hot, --dark-alt and so on (plus --name-rgb channels).
+ * Forest and ground do most of the work; the warm accents are highlights,
+ * one per layout and never as text on ground or surface.
  */
 :root {
-  --forest: #123d32;
-  --sage: #5c8a6e;
-  --leaf: #a7c7a0;
-  --sand: #f5ebd7;
-  --paper: #fbf6ea;
-  --sun: #f4a261;
-  --coral: #e76f51;
-  --ink-soft: #2b4a42;
-  --label: #2f5646;
-  --line: #e5d8bc;
-
   --primary-color: var(--forest);
   --secondary-color: var(--ink-soft);
-  --background-color: var(--sand);
+  --background-color: var(--ground);
   --accent-color: var(--line);
 
   /* syntax highlighting */
-  --sh-class: #2f5646;
-  --sh-identifier: #123d32;
-  --sh-sign: #5c8a6e;
-  --sh-string: #2b4a42;
-  --sh-keyword: #123d32;
-  --sh-comment: #5c8a6e;
-  --sh-jsxliterals: #2f5646;
-  --sh-property: #2b4a42;
-  --sh-entity: #2b4a42;
+  --sh-class: var(--label);
+  --sh-identifier: var(--forest);
+  --sh-sign: var(--sage);
+  --sh-string: var(--ink-soft);
+  --sh-keyword: var(--forest);
+  --sh-comment: var(--sage);
+  --sh-jsxliterals: var(--label);
+  --sh-property: var(--ink-soft);
+  --sh-entity: var(--ink-soft);
 }
 
 ::selection {
@@ -54,7 +45,7 @@ html {
 }
 
 body {
-  background-color: var(--sand);
+  background-color: var(--ground);
   color: var(--forest);
   line-height: 1.5;
 }
@@ -80,20 +71,20 @@ h3 {
   }
 
   .btn-primary {
-    @apply bg-forest text-paper hover:bg-ink-soft;
+    @apply bg-dark-alt text-surface hover:bg-dark-alt-hover;
   }
 
-  /* The one warm highlight on a forest panel or photo */
-  .btn-sun {
-    @apply bg-sun text-forest hover:bg-paper;
+  /* The one warm highlight on a dark panel or photo */
+  .btn-warm {
+    @apply bg-accent-warm text-forest hover:bg-surface;
   }
 
   .btn-on-dark {
-    @apply border border-paper/50 text-paper hover:bg-paper/10;
+    @apply border border-surface/50 text-surface hover:bg-surface/10;
   }
 
   .card {
-    @apply rounded-md border border-line bg-paper;
+    @apply rounded-md border border-line bg-surface;
   }
 
   .text-link {
@@ -235,7 +226,7 @@ table {
 
 [data-form].inline-container .form-control {
   font-family: inherit !important;
-  background-color: #fff !important;
+  background-color: var(--white) !important;
   color: var(--forest) !important;
   border: 1px solid var(--line) !important;
   border-radius: 6px !important;
@@ -258,14 +249,14 @@ table {
 [data-form].inline-container .btn-primary {
   font-family: inherit !important;
   font-weight: 600 !important;
-  background-color: var(--forest) !important;
-  border: 1px solid var(--forest) !important;
-  color: var(--paper) !important;
+  background-color: var(--dark-alt) !important;
+  border: 1px solid var(--dark-alt) !important;
+  color: var(--surface) !important;
   border-radius: 999px !important;
   padding: 10px 24px !important;
   cursor: pointer;
 }
 
 [data-form].inline-container .btn-primary:hover {
-  background-color: var(--ink-soft) !important;
+  background-color: var(--dark-alt-hover) !important;
 }
