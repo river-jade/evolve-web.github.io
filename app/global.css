@@ -260,3 +260,69 @@ table {
 [data-form].inline-container .btn-primary:hover {
   background-color: var(--dark-alt-hover) !important;
 }
+
+/*
+ * The photo strip's height, shared with the hero so the two together fill
+ * the first screen. It shrinks on short screens to stay in view.
+ */
+:root {
+  --photo-strip-height: clamp(8rem, 24svh, 13rem);
+}
+
+@media (min-width: 768px) {
+  :root {
+    --photo-strip-height: clamp(10rem, 30svh, 18rem);
+  }
+}
+
+/* The rest of the first screen, less the strip and its 0.75rem padding */
+.hero {
+  min-height: calc(100svh - var(--photo-strip-height) - 1.5rem);
+}
+
+.photo-strip-photo {
+  height: var(--photo-strip-height);
+}
+
+/* Photo strip: drifts left by exactly one of its two identical sets, then loops */
+.photo-strip {
+  overflow: hidden;
+}
+
+.photo-strip-track {
+  display: flex;
+  width: max-content;
+  animation: photo-strip-drift 120s linear infinite;
+}
+
+/* The end padding matches the gap, so both sets are the same width */
+.photo-strip-set {
+  display: flex;
+  gap: 0.75rem;
+  padding-right: 0.75rem;
+}
+
+.photo-strip[data-paused] .photo-strip-track {
+  animation-play-state: paused;
+}
+
+@keyframes photo-strip-drift {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .photo-strip {
+    overflow-x: auto;
+  }
+
+  .photo-strip-track {
+    animation: none;
+  }
+
+  .photo-strip-copy,
+  .photo-strip-toggle {
+    display: none;
+  }
+}
