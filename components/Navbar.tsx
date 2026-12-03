@@ -73,7 +73,7 @@ export function Navbar({ overlay = false }: { overlay?: boolean }) {
               className={cx(
                 "px-5 py-2 rounded-pill font-semibold transition-colors",
                 isTransparent
-                  ? "bg-accent-warm text-forest hover:bg-surface"
+                  ? "bg-accent-warm text-on-accent hover:bg-surface"
                   : "bg-dark-alt text-surface hover:bg-dark-alt-hover"
               )}
             >

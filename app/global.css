@@ -76,7 +76,7 @@ h3 {
 
   /* The one warm highlight on a dark panel or photo */
   .btn-warm {
-    @apply bg-accent-warm text-forest hover:bg-surface;
+    @apply bg-accent-warm text-on-accent hover:bg-surface;
   }
 
   .btn-on-dark {
