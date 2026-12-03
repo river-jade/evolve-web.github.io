@@ -3,30 +3,33 @@
 import { Navbar } from 'components/Navbar'
 import { Hero } from 'components/Hero'
 import { ValuesGrid } from 'components/ValuesGrid'
+import { PhotoMosaic, type MosaicPhoto } from 'components/PhotoMosaic'
 import ImageGallery from 'components/Gallery'
 import { PastEventsCompact } from 'components/PastEventsList'
 import Link from 'next/link'
 import { Icon } from 'components/Icon'
 
+// The collage near the top of the page; the first photo is the large one
+const featuredPhotos: MosaicPhoto[] = [
+  { src: '/images/gilwell-park-2026/opening-ceremony-spiral-3.jpeg', alt: 'People holding hands and laughing in the opening ceremony spiral dance' },
+  { src: '/images/gilwell-park-2026/lounge-at-dusk.JPG', alt: 'The lounge tent at dusk, glowing with string lights' },
+  { src: '/images/gilwell-park-2026/mandala-whole.jpeg', alt: 'A flower-shaped mandala made from bark, ferns and stones' },
+  { src: '/images/gilwell-park-2026/workshop.jpg', alt: 'People sitting in a circle for a workshop among the trees' },
+  { src: '/images/gilwell-park-2026/open-mic-melody-moon.JPG', alt: 'Melody Moon singing and playing guitar under pink lights', position: '50% 35%' },
+]
+
 export default function Page() {
-
-
 
   // Images from the original homepage.mdx
   const galleryImages = [
     { src: '/images/gilwell-park-2026/opening-ceremony.jpeg', alt: 'Opening ceremony at Gilwell Park 2026' },
     { src: '/images/gilwell-park-2026/opening-ceremony-spiral-1.jpeg', alt: 'Opening ceremony spiral' },
     { src: '/images/gilwell-park-2026/opening-ceremony-spiral-2.jpeg', alt: 'Opening ceremony spiral' },
-    { src: '/images/gilwell-park-2026/opening-ceremony-spiral-3.jpeg', alt: 'Opening ceremony spiral' },
-    { src: '/images/gilwell-park-2026/workshop.jpg', alt: 'Workshop at Gilwell Park' },
-    { src: '/images/gilwell-park-2026/mandala-whole.jpeg', alt: 'Mandala' },
     { src: '/images/gilwell-park-2026/mandala-close-up.jpeg', alt: 'Mandala close up' },
     { src: '/images/gilwell-park-2026/bridge-in-forest.JPG', alt: 'Bridge in the forest' },
     { src: '/images/gilwell-park-2026/lounge-tent.JPG', alt: 'Lounge tent' },
-    { src: '/images/gilwell-park-2026/lounge-at-dusk.JPG', alt: 'Lounge at dusk' },
     { src: '/images/gilwell-park-2026/pot-luck.JPG', alt: 'Pot luck' },
     { src: '/images/gilwell-park-2026/open-mic.jpg', alt: 'Open mic' },
-    { src: '/images/gilwell-park-2026/open-mic-melody-moon.JPG', alt: 'Melody Moon at the open mic' },
     { src: '/images/gilwell-park-2026/festival-at-night.JPG', alt: 'Festival at night' },
     { src: '/images/gilwell-park-2026/closing-ceremony.jpg', alt: 'Closing ceremony' },
     { src: '/images/spring-confest-2024/image-1.jpg', alt: 'Community gathering' },
@@ -37,6 +40,12 @@ export default function Page() {
     { src: '/images/bell-park-2025/image-2.jpg', alt: 'Gathering' },
     { src: '/images/bell-park-2025/image-3.jpg', alt: 'Nature' },
     { src: '/images/bell-park-2025/image-4.jpg', alt: 'Tent village' },
+    // These are also in the collage near the top, so they come last here
+    { src: '/images/gilwell-park-2026/opening-ceremony-spiral-3.jpeg', alt: 'Opening ceremony spiral' },
+    { src: '/images/gilwell-park-2026/workshop.jpg', alt: 'Workshop at Gilwell Park' },
+    { src: '/images/gilwell-park-2026/mandala-whole.jpeg', alt: 'Mandala' },
+    { src: '/images/gilwell-park-2026/lounge-at-dusk.JPG', alt: 'Lounge at dusk' },
+    { src: '/images/gilwell-park-2026/open-mic-melody-moon.JPG', alt: 'Melody Moon at the open mic' },
   ]
 
   return (
@@ -54,6 +63,9 @@ export default function Page() {
           <p className="text-lg text-ink-soft">
             It is both a response to the global metacrisis, and an invitation to co-create the more beautiful world our hearts know is possible.
           </p>
+        </div>
+        <div className="max-w-6xl mx-auto mb-16">
+          <PhotoMosaic photos={featuredPhotos} />
         </div>
         <div className="max-w-5xl mx-auto grid md:grid-cols-3 gap-10 text-center md:text-left">
           <div className="flex flex-col gap-3 items-center md:items-start">
