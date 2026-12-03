@@ -28,7 +28,10 @@ export function Hero() {
         </h1>
 
         <p className="text-body sm:text-xl text-surface max-w-2xl">
-          Radical co-creation, self-reliance, and deep connection in nature.
+          <span className="block text-[clamp(18px,5.8vw,22px)] leading-tight sm:text-[32px] mb-2">
+            Community. Culture. Movement.
+          </span>
+          Co-creating a more beautiful world.
         </p>
 
         <div className="flex flex-col sm:flex-row gap-4 mt-6">
