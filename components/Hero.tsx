@@ -7,7 +7,7 @@ export function Hero() {
       <div
         className="absolute inset-0 z-0"
         style={{
-          backgroundImage: "url('/images/bell-park-2025/image-4.jpg')",
+          backgroundImage: "url('/images/hero/dusk-forest-glow.jpg')",
           backgroundSize: 'cover',
           // Keep the treetops and sky; any crop comes off the bottom
           backgroundPosition: 'center top'
