@@ -1,6 +1,6 @@
 import './global.css'
 import localFont from 'next/font/local'
-import { Analytics } from '@vercel/analytics/react'
+import Script from 'next/script'
 import { SpeedInsights } from '@vercel/speed-insights/next'
 import Footer from 'components/Footer'
 import { cx } from 'lib/cx'
@@ -46,9 +46,15 @@ export default function RootLayout({
 
           <Footer />
 
-          <Analytics />
           <SpeedInsights />
         </main>
+
+        {/* Umami visitor analytics: https://cloud.umami.is. The ID is public, not a secret. */}
+        <Script
+          src="https://cloud.umami.is/script.js"
+          data-website-id="24ccccbd-28fa-443b-8e0d-a9283ed88e88"
+          strategy="afterInteractive"
+        />
       </body>
     </html>
   )
