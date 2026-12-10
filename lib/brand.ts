@@ -7,10 +7,11 @@
 // this file directly. To try a new palette, change values here only.
 //
 // Rules from brand/brand-guide.md: forest carries all text on light grounds.
-// The warm accents are highlights, never text on ground or surface; forest
-// text on top of them is fine. Body text must stay at 4.5:1 or better.
+// The warm accents are highlights, never text on ground or surface; text on
+// top of them is on-accent. Body text must stay at 4.5:1 or better.
 
 const forest = '#123D32'
+const clay = '#DA8A5F' // between rustic coral (#C1725C) and sun (#F4A261)
 
 export const colors = {
   // Greens
@@ -21,8 +22,9 @@ export const colors = {
   // Roles
   ground: '#F5EBD7', // Sand: the page
   surface: '#FBF6EA', // Paper: cards and panels, and text on dark
-  'accent-warm': '#F4A261', // Sun: highlight on dark, spiral arm on dark
-  'accent-hot': '#E76F51', // Coral: highlight on light, spiral arm on light
+  'accent-warm': clay, // highlight on dark, spiral arm on dark
+  'accent-hot': clay, // highlight on light, spiral arm on light
+  'on-accent': '#08201A', // text on the accents: forest on clay is only 4.47:1
   'dark-alt': forest, // primary buttons, dark bands, photo overlays
   'dark-alt-hover': '#2B4A42', // hover state for dark-alt buttons
   'label-on-dark': '#A7C7A0', // small labels on dark-alt; leaf unless a palette needs more contrast
