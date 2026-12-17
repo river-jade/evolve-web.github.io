@@ -23,7 +23,7 @@ export function Hero() {
       {/* Content */}
       <div className="relative z-20 text-center px-6 max-w-4xl mx-auto flex flex-col items-center gap-6 pt-28 pb-10 md:pb-14">
         <h1 className="font-display text-heading-1 sm:text-display lg:text-[72px] lg:leading-[1.05] text-surface">
-          Connect, Grow, Evolve together
+          Connect, Grow, Evolve Together
         </h1>
 
         <p className="text-[clamp(18px,5.8vw,22px)] leading-tight sm:text-[32px] text-surface max-w-2xl">
