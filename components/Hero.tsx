@@ -23,15 +23,11 @@ export function Hero() {
       {/* Content */}
       <div className="relative z-20 text-center px-6 max-w-4xl mx-auto flex flex-col items-center gap-6 pt-28 pb-10 md:pb-14">
         <h1 className="font-display text-heading-1 sm:text-display lg:text-[72px] lg:leading-[1.05] text-surface">
-          Come as a participant,<br className="hidden sm:inline" />{' '}
-          leave as a contributor.
+          Connect, Grow, Evolve together
         </h1>
 
-        <p className="text-body sm:text-xl text-surface max-w-2xl">
-          <span className="block text-[clamp(18px,5.8vw,22px)] leading-tight sm:text-[32px] mb-2">
-            Community. Culture. Movement.
-          </span>
-          Co-creating a more beautiful world.
+        <p className="text-[clamp(18px,5.8vw,22px)] leading-tight sm:text-[32px] text-surface max-w-2xl">
+          Co-creating a more beautiful world
         </p>
 
         <div className="flex flex-col sm:flex-row gap-4 mt-6">
