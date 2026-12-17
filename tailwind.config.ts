@@ -1,6 +1,6 @@
 import type { Config } from "tailwindcss";
 import plugin from "tailwindcss/plugin";
-import { colors as brandColors, hexToRgbChannels, photoOverlayOpacity } from "./lib/brand";
+import { colors as brandColors, hexToRgbChannels, photoOverlayOpacity } from "./lib/brand.ts";
 
 // Every colour token becomes CSS variables on :root, and the Tailwind
 // colour reads the variable, so changing lib/brand.ts recolours the site.
