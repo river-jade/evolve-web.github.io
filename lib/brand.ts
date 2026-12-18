@@ -11,7 +11,6 @@
 // top of them is on-accent. Body text must stay at 4.5:1 or better.
 
 const forest = '#123D32'
-const clay = '#DA8A5F' // between rustic coral (#C1725C) and sun (#F4A261)
 
 export const colors = {
   // Greens
@@ -20,11 +19,11 @@ export const colors = {
   leaf: '#A7C7A0', // light green fills, forest text only
 
   // Roles
-  ground: '#F5EBD7', // Sand: the page
-  surface: '#FBF6EA', // Paper: cards and panels, and text on dark
-  'accent-warm': clay, // highlight on dark, spiral arm on dark
-  'accent-hot': clay, // highlight on light, spiral arm on light
-  'on-accent': '#08201A', // text on the accents: forest on clay is only 4.47:1
+  ground: '#ECE8DF', // Stone: the page
+  surface: '#F8F6F1', // Chalk: cards and panels, and text on dark
+  'accent-warm': '#D29539', // Ochre: highlight on dark, spiral arm on dark. Too light for text on light grounds
+  'accent-hot': '#C85A3C', // Ember: highlight on light, spiral arm on light
+  'on-accent': '#08201A', // text on accent-warm buttons: 6.6:1 on Ochre
   'dark-alt': forest, // primary buttons, dark bands, photo overlays
   'dark-alt-hover': '#2B4A42', // hover state for dark-alt buttons
   'label-on-dark': '#A7C7A0', // small labels on dark-alt; leaf unless a palette needs more contrast
