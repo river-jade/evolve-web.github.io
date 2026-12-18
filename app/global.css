@@ -284,15 +284,27 @@ table {
   height: var(--photo-strip-height);
 }
 
-/* Photo strip: drifts left by exactly one of its two identical sets, then loops */
+/*
+ * Photo strip: PhotoStrip moves the track sideways, drifting and following
+ * drags, and wraps it by exactly one of its two identical sets to loop.
+ */
 .photo-strip {
   overflow: hidden;
+  cursor: grab;
+  user-select: none;
+  -webkit-user-select: none;
+  /* Sideways drags move the strip; up and down still scroll the page */
+  touch-action: pan-y;
+}
+
+.photo-strip.is-dragging {
+  cursor: grabbing;
 }
 
 .photo-strip-track {
   display: flex;
   width: max-content;
-  animation: photo-strip-drift 120s linear infinite;
+  will-change: transform;
 }
 
 /* The end padding matches the gap, so both sets are the same width */
@@ -302,26 +314,8 @@ table {
   padding-right: 0.75rem;
 }
 
-.photo-strip[data-paused] .photo-strip-track {
-  animation-play-state: paused;
-}
-
-@keyframes photo-strip-drift {
-  to {
-    transform: translateX(-50%);
-  }
-}
-
+/* Nothing drifts for people who ask for less motion, so nothing to pause */
 @media (prefers-reduced-motion: reduce) {
-  .photo-strip {
-    overflow-x: auto;
-  }
-
-  .photo-strip-track {
-    animation: none;
-  }
-
-  .photo-strip-copy,
   .photo-strip-toggle {
     display: none;
   }
